@@ -21,6 +21,13 @@
     "allowOffline": true
   },
   {
+    "id": "78d044732152892e",
+    "username": "Hoskelifetime",
+    "password": "Hoskelifetime",
+    "expiresAt": "2060-12-31",
+    "allowOffline": true
+  },
+  {
     "id": "android_device_id_2",
     "username": "user2",
     "password": "pass2",
