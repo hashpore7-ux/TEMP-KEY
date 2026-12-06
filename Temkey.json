@@ -5,6 +5,13 @@
     "password": "dpmods",
     "expiresAt": "2025-12-31",
     "allowOffline": true
+  }, 
+  {
+    "id": "56ca9da361e10fc8",
+    "username": "Hoskelifetime",
+    "password": "Hoskelifetime",
+    "expiresAt": "2060-12-31",
+    "allowOffline": true
   },
   {
     "id": "e43d280426ab6867",
